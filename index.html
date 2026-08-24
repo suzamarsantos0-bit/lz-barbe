@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>barbearia lz</title>
+    <link rel="stylesheet" type="text/css" href="batman arkam knight.css">
+    <script src="C:\html\Untitled-1.js"></script>
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#inicio" class="logo">
+                <span>✂</span>
+               LZ
+                <strong>BARBER</strong>
+            </a>
+
+            <nav class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#barbeiros">Barbeiros</a>
+                <a href="#agendamento">Agendar</a>
+            </nav>
+
+            <a href="#agendamento" class="btn btn-small">Agendar agora</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <p class="eyebrow">ESTILO • TRADIÇÃO • QUALIDADE</p>
+
+                <h1>
+                    Seu estilo merece
+                    <span>um corte impecável.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Cortes modernos, barba e aquele atendimento de primeira.
+                    Escolha seu horário e venha viver a experiência Premium.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#agendamento" class="btn">Agendar horário</a>
+                    <a href="#servicos" class="btn btn-outline">Ver serviços</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="section">
+            <div class="container">
+
+                <div class="section-title">
+                    <p class="eyebrow">NOSSOS SERVIÇOS</p>
+                    <h2>Escolha seu estilo</h2>
+                    <p>
+                        Serviços profissionais para você sair da cadeira
+                        se sentindo ainda melhor.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">✂️</div>
+                        <h3>Corte Masculino</h3>
+                        <p>Corte clássico ou moderno feito de acordo com seu estilo.</p>
+                        <strong>R$ 10,00</strong>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🧔</div>
+                        <h3>Barba</h3>
+                        <p>Modelagem, acabamento e toalha quente para sua barba.</p>
+                        <strong>R$ 5,00</strong>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🔥</div>
+                        <h3>Corte + Barba</h3>
+                        <p>O combo completo para renovar totalmente seu visual.</p>
+                        <strong>R$ 20,00</strong>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">💈</div>
+                        <h3>Pezinho</h3>
+                        <p>Acabamento perfeito para manter seu corte sempre alinhado.</p>
+                        <strong>R$ 5,00</strong>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BARBEIROS -->
+        <section id="barbeiros" class="section section-dark">
+            <div class="container">
+
+                <div class="section-title">
+                    <p class="eyebrow">NOSSA EQUIPE</p>
+                    <h2>Barbeiros</h2>
+                    <p>
+                        Escolha o profissional que vai cuidar do seu visual.
+                    </p>
+                </div>
+
+                <div class="barbers-grid">
+
+                    <article class="barber-card">
+                        <div class="avatar">MC</div>
+                        <h3>Luiz</h3>
+                        <p>ainda iniciante</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENDAMENTO -->
+        <section id="agendamento" class="section booking-section">
+            <div class="container">
+
+                <div class="section-title">
+                    <p class="eyebrow">RESERVE SEU HORÁRIO</p>
+                    <h2>Agende seu atendimento</h2>
+                    <p>
+                        Escolha o serviço, barbeiro, data e horário.
+                    </p>
+                </div>
+
+                <div class="booking-wrapper">
+
+                    <form id="bookingForm" class="booking-form">
+
+                        <div class="form-group">
+                            <label for="name">Seu nome</label>
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Digite seu nome"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">WhatsApp</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="(47) 99999-9999"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Serviço</label>
+
+                            <select id="service" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="Corte Masculino">Corte Masculino - R$ 10</option>
+                                <option value="Barba">Barba - R$ 5</option>
+                                <option value="Corte + Barba">Corte + Barba - R$ 20</option>
+                                <option value="Pezinho">Pezinho - R$ 5</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Data</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Horário</label>
+
+                            <div id="timeSlots" class="time-slots">
+                                <p class="time-message">
+                                    Escolha uma data para ver os horários.
+                                </p>
+                            </div>
+
+                            <input type="hidden" id="selectedTime" required>
+                        </div>
+
+                        <button type="submit" class="btn booking-button">
+                            Confirmar agendamento
+                        </button>
+
+                    </form>
+
+                    <!-- RESUMO -->
+                    <aside class="booking-summary">
+
+                        <div class="summary-icon">✂</div>
+
+                        <h3>Seu agendamento</h3>
+
+                        <div id="summaryContent">
+                            <p class="empty-summary">
+                                Preencha o formulário para visualizar
+                                os detalhes do seu agendamento.
+                            </p>
+                        </div>
+
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact-section">
+            <div class="container contact-content">
+                <div>
+                    <p class="eyebrow">VENHA NOS VISITAR</p>
+                    <h2>Pronto para renovar seu visual?</h2>
+                    <p>Estamos esperando por você.</p>
+                </div>
+
+                <div class="contact-info">
+                    <p>📍 Rua da Barbearia, 123</p>
+                    <p>📞 (47) 99999-9999</p>
+                    <p>🕐 Segunda a sábado: 09:00 às 20:00</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <p>
+            © 2026 Barbearia Premium. Todos os direitos reservados.
+        </p>
+    </footer>
+
+    <!-- MODAL DE CONFIRMAÇÃO -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-modal">
+                ×
+            </button>
+
+            <div class="success-icon">✓</div>
+
+            <h2>Agendamento confirmado!</h2>
+
+            <p id="confirmationText"></p>
+
+            <button id="newBooking" class="btn">
+                Fazer outro agendamento
+            </button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+</body>
+</html>
